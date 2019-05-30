@@ -1,7 +1,4 @@
 
-
-# Werkomgeving
-
 Voor ons project, de friendly robot, werken we met Gitlab en Drive.
 
  
