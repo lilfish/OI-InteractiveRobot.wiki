@@ -1,5 +1,7 @@
 # Settings component
 
+Het settings component is [hier te vinden](https://git.fhict.nl/I338662/oi_robot_interaction/blob/master/Code/ThreeJS/settings_component.js)
+
 In de settings component zijn er bepaalde settings functionaliteiten. 
 
 ## Reset functie
