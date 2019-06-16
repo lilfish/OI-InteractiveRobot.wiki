@@ -11,12 +11,12 @@ De component heeft 3 functies:
 
 ## fetchData
 
-De fetch data functie haalt heletijd data van localhost:5000 op. Het python gedeelte is uitegrust met Flask. Dit is een kleine http server die op poort 5000 alle json geeft die nodig is voor de andere twee functies. De fetch data functie word elke seconden opnieuw aangeroepen. De functie ziet er als volgt uit:
+De fetch data functie haalt heletijd data van de data.json op. Het python gedeelte genereerd een data.json bestand in de hoofdfolder van ThreeJS. De fetch data functie word elke seconden opnieuw aangeroepen. De functie ziet er als volgt uit:
 
 ```javascript
 // using the Fetch API
 function fetchData(){
-fetch('http://localhost:5000/', {
+fetch('data.json', {
         mode: 'cors' // 'cors' by default
     })
     .then(function (response) {
